@@ -59,3 +59,20 @@ binding at `<git-dir>/powercontext/codex-workspace.json`:
 Find `<git-dir>` with `git rev-parse --absolute-git-dir` in the checkout.
 The binding selects the journal key only. Core still selects the sessions.
 Without a binding, backfill uses the new key; it does not move old journal data.
+
+
+## Development and releases
+
+Build and run this repository as a standalone Rust package:
+
+```bash
+cargo build --locked
+cargo test --locked
+cargo run --locked -- --recall-extension-manifest
+cargo run --locked -- --help
+```
+
+Cargo.toml is the version source. A v<version> tag starts the release workflow.
+For a manual run, select the same tag in the workflow input.
+The workflow publishes four platform archives and checksums with generated release notes.
+After publication, run catalog-sync.yml in recall-org/extensions to update the official catalog.

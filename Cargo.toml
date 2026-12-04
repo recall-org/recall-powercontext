@@ -4,7 +4,7 @@ version = "0.1.3"
 edition = "2024"
 license = "MIT"
 description = "Backfill Recall sessions into PowerContext Content Sources"
-repository = "https://github.com/samzong/Recall"
+repository = "https://github.com/recall-org/recall-powercontext"
 publish = false
 
 [dependencies]
