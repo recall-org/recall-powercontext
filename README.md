@@ -1,6 +1,6 @@
 # recall-powercontext
 
-Official Recall extension that writes indexed sessions to a local PowerContext
+Official Recall extension that writes indexed sessions to a local [PowerContext](https://github.com/oceanbase/powercontext)
 Server as Content Sources. PowerContext still owns Memory extraction. This
 extension does not write Artifacts or inject context.
 
